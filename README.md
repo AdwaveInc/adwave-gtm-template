@@ -13,7 +13,7 @@ Full guide: https://waverunner.adwave.com/docs/tracking/google-tag-manager
 
 ## Consent
 
-The template reads Google Tag Manager's consent for `ad_storage` and `ad_user_data` and passes it to the tag before the tag loads. While either is denied, the tag shares nothing with ad networks, and it stores nothing as the visitor's decline. Adwave still counts the visit itself. When consent changes, the template tells the tag.
+The template reads Google Tag Manager's consent for `ad_storage` and `ad_user_data` and passes it to the tag before the tag loads. While either is denied, the tag shares nothing with ad networks. Adwave still counts the visit itself. The template's own hold isn't saved, and when consent changes, the template tells the tag. A denial your cookie banner sends through Consent Mode (`gtag('consent', 'update', …)`) is saved as the visitor's decline, as it is without the template.
 
 The template can load only `https://waverunner.adwave.com/t/*`.
 
