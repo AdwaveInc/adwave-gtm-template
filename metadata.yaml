@@ -1,0 +1,5 @@
+homepage: "https://adwave.com"
+documentation: "https://waverunner.adwave.com/docs/tracking/google-tag-manager"
+versions:
+  - sha: ee715d5d22ff413b9277596f0c1d4a61f32e08aa
+    changeNotes: First version. Loads the Adwave tag, passes Google Tag Manager's ad storage consent to it, and sends purchases, leads, sign-ups and custom events.
